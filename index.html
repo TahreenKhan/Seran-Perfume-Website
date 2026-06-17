@@ -1,0 +1,1141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SERAN - Ultra-premium luxury fragrance house. Experience exquisite scents crafted with raw golden ingredients, luxury packaging, and authentic craftsmanship.">
+  <title>SERAN | Luxury. Elegance. Timeless Fragrance.</title>
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       HEADER & NAVIGATION
+       ========================================================================== -->
+  <header class="header-wrapper" id="header">
+    <div class="container header-container">
+      <!-- Mobile Menu Button -->
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Open navigation menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+        </svg>
+      </button>
+
+      <!-- Logo (Left) -->
+      <a href="#home" class="logo">
+        SERAN<span>.</span>
+      </a>
+
+      <!-- Navigation Links (Center) -->
+      <nav class="nav-desktop">
+        <ul class="nav-menu">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#collections" class="nav-link">Collections</a></li>
+          <li><a href="#bestsellers" class="nav-link">Best Sellers</a></li>
+          <li><a href="#signature-lab" class="nav-link">Signature Lab</a></li>
+          <li><a href="#giftsets" class="nav-link">Gift Sets</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Action Icons (Right) -->
+      <div class="header-actions">
+        <!-- Search Button -->
+        <button class="action-btn" id="search-toggle" aria-label="Search fragrances">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
+          </svg>
+        </button>
+
+        <!-- Wishlist Button -->
+        <button class="action-btn" id="wishlist-toggle" aria-label="View wishlist">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+          </svg>
+          <span class="badge" id="wishlist-badge" style="display: none;">0</span>
+        </button>
+
+        <!-- Cart Button -->
+        <button class="action-btn" id="cart-toggle" aria-label="View shopping cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 10-7.5 0v4.5m11.356-1.993l1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 01-1.12-1.243l1.264-12A1.125 1.125 0 015.513 7.5h12.974c.576 0 1.059.435 1.119 1.007zM8.625 10.5a.375.375 0 11-.75 0 .375.375 0 01.75 0zm7.5 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z" />
+          </svg>
+          <span class="badge" id="cart-badge" style="display: none;">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Drawer Drawer -->
+  <div class="mobile-menu-drawer" id="mobile-menu">
+    <button class="mobile-menu-close" id="mobile-menu-close" aria-label="Close menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+      </svg>
+    </button>
+    <ul class="mobile-menu-list">
+      <li><a href="#home" class="mobile-menu-link">Home</a></li>
+      <li><a href="#collections" class="mobile-menu-link">Collections</a></li>
+      <li><a href="#bestsellers" class="mobile-menu-link">Best Sellers</a></li>
+      <li><a href="#signature-lab" class="mobile-menu-link">Signature Lab</a></li>
+      <li><a href="#giftsets" class="mobile-menu-link">Gift Sets</a></li>
+      <li><a href="#about" class="mobile-menu-link">About</a></li>
+      <li><a href="#contact" class="mobile-menu-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <main id="main-homepage-content">
+
+  <!-- ==========================================================================
+       HERO SCROLL-CONTROLLED SECTION
+       ========================================================================== -->
+  <!-- Premium preloader for loading images -->
+  <div class="seran-loader" id="seran-loader">
+    <div class="loader-content">
+      <div class="loader-logo">SERAN<span>.</span></div>
+      <div class="loader-bar-bg">
+        <div class="loader-bar-fill" id="loader-bar-fill"></div>
+      </div>
+      <div class="loader-text" id="loader-text">Loading Atelier... 0%</div>
+    </div>
+  </div>
+
+  <div class="hero-pinned-container" id="home">
+    <div class="hero-sticky-viewport">
+      <canvas id="hero-canvas"></canvas>
+      <div class="hero-overlay-glow"></div>
+
+      <!-- Narrative Overlay Panels for 7 Storytelling Phases -->
+      <div class="hero-story-overlays">
+        
+        <!-- Phase 1: Fragrance Awakening -->
+        <div class="story-phase phase-1" id="phase-1">
+          <div class="narrative-content centered">
+            <h1 class="brand-title">SERAN</h1>
+            <p class="brand-subtitle">Luxury. Elegance. Timeless Fragrance.</p>
+          </div>
+        </div>
+
+        <!-- Phase 2: Fragrance Journey -->
+        <div class="story-phase phase-2" id="phase-2">
+          <div class="narrative-content centered">
+            <h2 class="narrative-title text-reveal">Experience Luxury Through Scent</h2>
+          </div>
+        </div>
+
+        <!-- Phase 3: Floral Notes -->
+        <div class="story-phase phase-3" id="phase-3">
+          <div class="float-labels-container">
+            <div class="float-label note-rose" style="top: 28%; left: 22%;">
+              <span class="note-dot"></span>
+              <span class="note-name">Rose</span>
+            </div>
+            <div class="float-label note-jasmine" style="top: 42%; left: 72%;">
+              <span class="note-dot"></span>
+              <span class="note-name">Jasmine</span>
+            </div>
+            <div class="float-label note-peony" style="top: 68%; left: 32%;">
+              <span class="note-dot"></span>
+              <span class="note-name">Peony</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Phase 4: Warm Base Notes -->
+        <div class="story-phase phase-4" id="phase-4">
+          <div class="float-labels-container">
+            <div class="float-label note-amber" style="top: 32%; left: 68%;">
+              <span class="note-dot"></span>
+              <span class="note-name">Amber</span>
+            </div>
+            <div class="float-label note-vanilla" style="top: 58%; left: 18%;">
+              <span class="note-dot"></span>
+              <span class="note-name">Vanilla</span>
+            </div>
+            <div class="float-label note-sandalwood" style="top: 72%; left: 74%;">
+              <span class="note-dot"></span>
+              <span class="note-name">Sandalwood</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Phase 5: SERAN Symbol Formation -->
+        <div class="story-phase phase-5" id="phase-5">
+          <div class="narrative-content centered">
+            <h2 class="narrative-title tracking-wide">Crafted From Fragrance</h2>
+          </div>
+        </div>
+
+        <!-- Phase 6: Bottle Materialization -->
+        <div class="story-phase phase-6" id="phase-6">
+          <div class="narrative-content centered">
+            <h2 class="narrative-title text-reveal">The Essence Of SERAN</h2>
+          </div>
+        </div>
+
+        <!-- Phase 7: Final Product Reveal -->
+        <div class="story-phase phase-7" id="phase-7">
+          <div class="narrative-content centered">
+            <h2 class="narrative-title">Leave A Lasting Impression</h2>
+            <div class="hero-final-actions">
+              <a href="#collections" class="btn btn-primary btn-discover-collection" id="discover-btn" style="pointer-events: none; opacity: 0.3;">Discover Collection</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       COLLECTIONS SECTION
+       ========================================================================== -->
+  <section class="collections-section" id="collections">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Exquisite Curations</span>
+        <h2 class="section-title">The Collections</h2>
+      </div>
+      
+      <div class="collections-grid">
+        <!-- Women's Collection -->
+        <div class="collection-card womens" onclick="openCollectionPage('Women\'s Collection')">
+          <img class="collection-img" src="assets/images/category_womens.png" alt="Delicate florals representing SERAN Women's Collection">
+          <div class="collection-overlay">
+            <h3 class="collection-title">Women's Collection</h3>
+            <div class="collection-notes">
+              <span class="collection-note-tag">Floral</span>
+              <span class="collection-note-tag">Elegant</span>
+              <span class="collection-note-tag">Romantic</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Men's Collection -->
+        <div class="collection-card mens" onclick="openCollectionPage('Men\'s Collection')">
+          <img class="collection-img" src="assets/images/category_mens.png" alt="Woody and leather elements representing SERAN Men's Collection">
+          <div class="collection-overlay">
+            <h3 class="collection-title">Men's Collection</h3>
+            <div class="collection-notes">
+              <span class="collection-note-tag">Woody</span>
+              <span class="collection-note-tag">Leather</span>
+              <span class="collection-note-tag">Amber</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Unisex Collection -->
+        <div class="collection-card unisex" onclick="openCollectionPage('Unisex Collection')">
+          <img class="collection-img" src="assets/images/category_unisex.png" alt="Citrus and modern packaging representing SERAN Unisex Collection">
+          <div class="collection-overlay">
+            <h3 class="collection-title">Unisex Collection</h3>
+            <div class="collection-notes">
+              <span class="collection-note-tag">Fresh</span>
+              <span class="collection-note-tag">Modern</span>
+              <span class="collection-note-tag">Citrus</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Oud Collection -->
+        <div class="collection-card oud" onclick="openCollectionPage('Oud Collection')">
+          <img class="collection-img" src="assets/images/category_oud.png" alt="Prestigious dark bottle representing SERAN Oud Collection">
+          <div class="collection-overlay">
+            <h3 class="collection-title">Oud Collection</h3>
+            <div class="collection-notes">
+              <span class="collection-note-tag">Rich</span>
+              <span class="collection-note-tag">Middle Eastern</span>
+              <span class="collection-note-tag">Prestigious</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Limited Edition -->
+        <div class="collection-card limited" onclick="openCollectionPage('Limited Edition')">
+          <img class="collection-img" src="assets/images/category_limited.png" alt="Champagne pedestal and gold perfume representing SERAN Limited Edition">
+          <div class="collection-overlay">
+            <h3 class="collection-title">Limited Edition</h3>
+            <div class="collection-notes">
+              <span class="collection-note-tag">Exclusive</span>
+              <span class="collection-note-tag">Rare</span>
+              <span class="collection-note-tag">Premium</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       FEATURED PERFUMES SECTION
+       ========================================================================== -->
+  <section class="featured-section" id="products">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Fragrance Atelier</span>
+        <h2 class="section-title">Featured Creations</h2>
+      </div>
+
+      <div class="products-grid">
+        <!-- Product 1: SERAN Gold -->
+        <div class="product-card">
+          <button class="wishlist-toggle-btn" data-id="1" onclick="toggleWishlist(1)" aria-label="Add to wishlist">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+          </button>
+          <div class="product-media">
+            <img class="product-img" src="assets/images/perfume_gold.png" alt="SERAN Gold Perfume Flacon">
+          </div>
+          <div class="product-info">
+            <span class="product-category">Limited Edition</span>
+            <h3 class="product-title">SERAN Gold</h3>
+            <p class="product-desc">An opulent, warm golden fragrance radiating timeless prestige and an unforgettable aura of luxury.</p>
+            <div class="product-notes">
+              Notes: <span>Champagne, Saffron, Golden Amber</span>
+            </div>
+            <div class="product-footer">
+              <span class="product-price">$285.00</span>
+              <button class="add-cart-link" onclick="addToCart(1)">Add To Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2: Oud de L'Empereur -->
+        <div class="product-card">
+          <button class="wishlist-toggle-btn" data-id="2" onclick="toggleWishlist(2)" aria-label="Add to wishlist">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+          </button>
+          <div class="product-media">
+            <img class="product-img" src="assets/images/perfume_oud.png" alt="Oud de L'Empereur Perfume Flacon">
+          </div>
+          <div class="product-info">
+            <span class="product-category">Oud Collection</span>
+            <h3 class="product-title">Oud de L'Empereur</h3>
+            <p class="product-desc">A majestic, rich wood blend designed for those who command respect and seek absolute Middle Eastern prestige.</p>
+            <div class="product-notes">
+              Notes: <span>Cambodian Oud, Rose, Sandalwood</span>
+            </div>
+            <div class="product-footer">
+              <span class="product-price">$340.00</span>
+              <button class="add-cart-link" onclick="addToCart(2)">Add To Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3: Rose de Soie -->
+        <div class="product-card">
+          <button class="wishlist-toggle-btn" data-id="3" onclick="toggleWishlist(3)" aria-label="Add to wishlist">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+          </button>
+          <div class="product-media">
+            <img class="product-img" src="assets/images/perfume_rose.png" alt="Rose de Soie Perfume Flacon">
+          </div>
+          <div class="product-info">
+            <span class="product-category">Women's Collection</span>
+            <h3 class="product-title">Rose de Soie</h3>
+            <p class="product-desc">A delicate, romantic whisper of silk and velvet floral notes, capturing modern feminine sophistication.</p>
+            <div class="product-notes">
+              Notes: <span>Turkish Rose, Silk Musk, Vanilla Bean</span>
+            </div>
+            <div class="product-footer">
+              <span class="product-price">$260.00</span>
+              <button class="add-cart-link" onclick="addToCart(3)">Add To Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4: Elysian Fresh -->
+        <div class="product-card">
+          <button class="wishlist-toggle-btn" data-id="4" onclick="toggleWishlist(4)" aria-label="Add to wishlist">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+          </button>
+          <div class="product-media">
+            <img class="product-img" src="assets/images/perfume_citrus.png" alt="Elysian Fresh Perfume Flacon">
+          </div>
+          <div class="product-info">
+            <span class="product-category">Unisex Collection</span>
+            <h3 class="product-title">Elysian Fresh</h3>
+            <p class="product-desc">A modern, bright scent combining crisp sea breeze and premium luxury citrus clarity.</p>
+            <div class="product-notes">
+              Notes: <span>Calabrian Bergamot, Mint, Ambergris</span>
+            </div>
+            <div class="product-footer">
+              <span class="product-price">$245.00</span>
+              <button class="add-cart-link" onclick="addToCart(4)">Add To Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       BEST SELLERS SECTION (Custom Premium Carousel)
+       ========================================================================== -->
+  <section class="bestsellers-section" id="bestsellers">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Highly Coveted</span>
+        <h2 class="section-title">Best Sellers</h2>
+      </div>
+
+      <div class="carousel-container">
+        <!-- Controls -->
+        <button class="carousel-btn prev" id="carousel-prev" aria-label="Previous slide">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" />
+          </svg>
+        </button>
+        <button class="carousel-btn next" id="carousel-next" aria-label="Next slide">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
+          </svg>
+        </button>
+
+        <div class="carousel-viewport">
+          <div class="carousel-track" id="carousel-track">
+            
+            <!-- Slide 1: SERAN Gold -->
+            <div class="carousel-slide">
+              <div class="slide-media">
+                <img class="slide-img" src="assets/images/perfume_gold.png" alt="SERAN Gold premium flacon">
+              </div>
+              <div class="slide-info">
+                <span class="slide-badge">Signature Perfume</span>
+                <h3 class="slide-title">SERAN Gold</h3>
+                <p class="slide-description">
+                  Our crown jewel creation. A rich, golden composition that weaves delicate champagne bubbles with precious saffron threads, ending in a warm cocoon of rare fossilized amber. Made for grand entries.
+                </p>
+                <div class="slide-notes-list">
+                  <span class="slide-note-item">Top: <strong>Champagne</strong></span>
+                  <span class="slide-note-item">Heart: <strong>Saffron</strong></span>
+                  <span class="slide-note-item">Base: <strong>Golden Amber</strong></span>
+                </div>
+                <div class="slide-actions">
+                  <span class="slide-price">$285.00</span>
+                  <button class="btn btn-primary" onclick="addToCart(1)">Add To Cart</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2: Oud de L'Empereur -->
+            <div class="carousel-slide">
+              <div class="slide-media">
+                <img class="slide-img" src="assets/images/perfume_oud.png" alt="Oud de L'Empereur premium flacon">
+              </div>
+              <div class="slide-info">
+                <span class="slide-badge">Royal Prestige</span>
+                <h3 class="slide-title">Oud de L'Empereur</h3>
+                <p class="slide-description">
+                  A deeply rich fragrance that balances the wild complexity of aged Cambodian agarwood with the refined sweetness of fresh Damascus rose. A statement of heritage, power, and prestige.
+                </p>
+                <div class="slide-notes-list">
+                  <span class="slide-note-item">Top: <strong>Oud Wood</strong></span>
+                  <span class="slide-note-item">Heart: <strong>Damascus Rose</strong></span>
+                  <span class="slide-note-item">Base: <strong>Sandalwood</strong></span>
+                </div>
+                <div class="slide-actions">
+                  <span class="slide-price">$340.00</span>
+                  <button class="btn btn-primary" onclick="addToCart(2)">Add To Cart</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 3: Rose de Soie -->
+            <div class="carousel-slide">
+              <div class="slide-media">
+                <img class="slide-img" src="assets/images/perfume_rose.png" alt="Rose de Soie premium flacon">
+              </div>
+              <div class="slide-info">
+                <span class="slide-badge">Feminine Masterpiece</span>
+                <h3 class="slide-title">Rose de Soie</h3>
+                <p class="slide-description">
+                  Like fine silk sliding against bare skin. A pristine bouquet of Turkish rose absolute draped in velvety white musk, anchored in the smooth warmth of organic Madagascar vanilla beans.
+                </p>
+                <div class="slide-notes-list">
+                  <span class="slide-note-item">Top: <strong>Turkish Rose</strong></span>
+                  <span class="slide-note-item">Heart: <strong>Silk Musk</strong></span>
+                  <span class="slide-note-item">Base: <strong>Madagascar Vanilla</strong></span>
+                </div>
+                <div class="slide-actions">
+                  <span class="slide-price">$260.00</span>
+                  <button class="btn btn-primary" onclick="addToCart(3)">Add To Cart</button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Carousel Indicators -->
+        <div class="carousel-indicators" id="carousel-indicators"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SERAN SIGNATURE LAB™ SECTION
+       ========================================================================== -->
+  <section class="signature-lab-section" id="signature-lab">
+    <!-- Flying fragrance particles container -->
+    <div class="lab-background-glow"></div>
+    <div class="lab-volumetric-light"></div>
+    <canvas id="lab-particles-canvas"></canvas>
+
+    <div class="container">
+      <!-- Section Header -->
+      <div class="section-header">
+        <span class="section-subtitle">Craft Your Signature Scent</span>
+        <h2 class="section-title">SERAN Signature Lab™</h2>
+        <p class="section-description-main">Create a fragrance as unique as your story.</p>
+      </div>
+
+      <!-- Quick Start Signatures Selection -->
+      <div class="quick-start-container">
+        <span class="quick-start-title">Start with a Signature Scent</span>
+        <div class="quick-start-pills">
+          <button class="btn-qs" data-preset="romantic">✨ Romantic</button>
+          <button class="btn-qs" data-preset="royal">✨ Royal</button>
+          <button class="btn-qs" data-preset="elegant">✨ Elegant</button>
+          <button class="btn-qs" data-preset="fresh">✨ Fresh</button>
+          <button class="btn-qs" data-preset="mysterious">✨ Mysterious</button>
+          <button class="btn-qs" data-preset="seductive">✨ Seductive</button>
+          <button class="btn-qs" data-preset="signature">✨ Signature SERAN</button>
+        </div>
+      </div>
+
+      <!-- 3-Column Workspace Layout -->
+      <div class="lab-workspace-layout">
+        <!-- COLUMN 1: Ingredient Discovery System -->
+        <div class="lab-column discovery-column">
+          <div class="column-header">
+            <h3 class="column-title">Ingredient Discovery</h3>
+            <span class="column-subtitle">Explore notes & adjust intensities</span>
+          </div>
+
+          <!-- Category Tabs -->
+          <div class="category-tabs-wrapper">
+            <div class="category-tabs" id="ingredient-categories">
+              <button class="tab-btn active" data-category="sweet">Sweet</button>
+              <button class="tab-btn" data-category="fresh">Fresh</button>
+              <button class="tab-btn" data-category="floral">Floral</button>
+              <button class="tab-btn" data-category="woody">Woody</button>
+              <button class="tab-btn" data-category="oriental">Oriental</button>
+              <button class="tab-btn" data-category="oud">Oud</button>
+            </div>
+          </div>
+
+          <!-- Compact Ingredients Grid -->
+          <div class="ingredients-mini-grid" id="ingredients-mini-grid">
+            <!-- Populated dynamically by app.js -->
+          </div>
+
+          <!-- Live Perfume DNA -->
+          <div class="lab-panel dna-panel">
+            <h3 class="panel-title">Scent DNA</h3>
+            <div class="dna-meters-list">
+              
+              <div class="dna-meter-item">
+                <div class="dna-meter-meta">
+                  <span>Luxury</span>
+                  <span id="dna-val-luxury">90%</span>
+                </div>
+                <div class="dna-track">
+                  <div class="dna-fill" id="dna-fill-luxury" style="width: 90%;"></div>
+                </div>
+              </div>
+
+              <div class="dna-meter-item">
+                <div class="dna-meter-meta">
+                  <span>Uniqueness</span>
+                  <span id="dna-val-uniqueness">80%</span>
+                </div>
+                <div class="dna-track">
+                  <div class="dna-fill" id="dna-fill-uniqueness" style="width: 80%;"></div>
+                </div>
+              </div>
+
+              <div class="dna-meter-item">
+                <div class="dna-meter-meta">
+                  <span>Masculinity</span>
+                  <span id="dna-val-masculinity">50%</span>
+                </div>
+                <div class="dna-track">
+                  <div class="dna-fill" id="dna-fill-masculinity" style="width: 50%;"></div>
+                </div>
+              </div>
+
+              <div class="dna-meter-item">
+                <div class="dna-meter-meta">
+                  <span>Femininity</span>
+                  <span id="dna-val-femininity">50%</span>
+                </div>
+                <div class="dna-track">
+                  <div class="dna-fill" id="dna-fill-femininity" style="width: 50%;"></div>
+                </div>
+              </div>
+
+              <div class="dna-meter-item">
+                <div class="dna-meter-meta">
+                  <span>Harmony</span>
+                  <span id="dna-val-harmony">85%</span>
+                </div>
+                <div class="dna-track">
+                  <div class="dna-fill" id="dna-fill-harmony" style="width: 85%;"></div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- COLUMN 2: SERAN Signature Perfume Vessel™ -->
+        <div class="lab-column vessel-column">
+          <div class="vessel-outer-wrapper">
+            <!-- Visual Floating Glows -->
+            <div class="vessel-pulse-glow"></div>
+            
+            <!-- The Perfume Vessel Frame -->
+            <div class="crystal-perfume-vessel" id="crystal-perfume-vessel">
+              <!-- Dynamic fluid, sparkles, mist, wisp trails, perfume bottle drawing canvas -->
+              <canvas id="vessel-essence-canvas"></canvas>
+            </div>
+            <span class="vessel-label">SERAN Signature Perfume Vessel™</span>
+          </div>
+        </div>
+
+        <!-- COLUMN 3: Pricing + Actions -->
+        <div class="lab-column actions-column">
+
+          <!-- Custom Naming Form -->
+          <div class="lab-panel naming-panel">
+            <div class="form-group-luxury">
+              <input type="text" id="creation-name-input" class="form-input-luxury" required placeholder=" " max="20" value="Midnight Bloom">
+              <label for="creation-name-input" class="form-label-luxury">Label Your Creation</label>
+            </div>
+          </div>
+
+          <!-- Live Price Calculator -->
+          <div class="lab-panel price-panel">
+            <h3 class="panel-title">Price Summary</h3>
+            <div class="price-breakdown-list" id="price-breakdown-list">
+              <!-- Populated dynamically by app.js -->
+            </div>
+          </div>
+
+          <!-- Actions Panel -->
+          <div class="lab-panel actions-panel">
+            <button class="btn btn-action" id="btn-add-creation-wishlist">Add To WishList</button>
+            <button class="btn btn-secondary btn-action" id="btn-add-creation-cart">Add To Cart</button>
+            <p class="mix-notice-warning" id="mix-warning-msg">Add ingredients to complete your formula.</p>
+          </div>
+
+          <!-- Saved Creations Board -->
+          <div class="lab-panel creations-board" id="creations-board-panel" style="display: none;">
+            <h3 class="panel-title">My Creations</h3>
+            <div class="creations-list" id="saved-creations-list">
+              <!-- Dynamically populated -->
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       ABOUT SERAN SECTION
+       ========================================================================== -->
+  <section class="about-section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-content">
+          <span class="section-subtitle">Heritage & Philosophy</span>
+          <h2 class="section-title" style="display:block; margin-bottom: 40px; text-align:left;">The Story of SERAN</h2>
+          <div class="about-story">
+            <p>
+              Founded on the belief that a fragrance is a person's most intimate silent language, SERAN was born in the pursuit of olfactory perfection. Our name represents light, serenity, and timeless luxury. We do not design simple perfumes; we curate liquid art that resides in crystal vessels.
+            </p>
+            <p>
+              Every single perfume bottle begins in the minds of our master perfumers, who hand-select raw ingredients from sustainable flower fields in Grasse, resin woods in Cambodia, and citrus orchards in Calabria. Our craftsmanship is defined by slow maceration and strict purity.
+            </p>
+            <p>
+              We create multi-layered olfactory journeys that evolve gracefully on the skin, leaving a sillage that is distinct, prestigious, and elegantly enduring. This is the art of SERAN: Luxury. Elegance. Timeless Fragrance.
+            </p>
+          </div>
+        </div>
+        <div class="about-visual">
+          <div class="about-image-frame">
+            <img class="about-img" src="assets/images/about_creation.png" alt="Raw perfume ingredients (jasmine, vanilla pods, gold flakes) representing craftsmanship">
+            <div class="about-badge">
+              <span class="about-badge-number">100%</span>
+              <span class="about-badge-text">Pure Botanical<br>Extracts</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       WHY SERAN SECTION
+       ========================================================================== -->
+  <section class="why-section">
+    <div class="container">
+      <div class="why-grid">
+        <!-- Why 1: Long Lasting -->
+        <div class="why-card">
+          <div class="why-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h3 class="why-title">Long Lasting</h3>
+          <p class="why-desc">High oil concentration ensures the fragrance remains vibrant on your skin for over 12 hours.</p>
+        </div>
+
+        <!-- Why 2: Premium Ingredients -->
+        <div class="why-card">
+          <div class="why-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 013 12c0-.778.099-1.533.284-2.253" />
+            </svg>
+          </div>
+          <h3 class="why-title">Premium Ingredients</h3>
+          <p class="why-desc">Exclusively sourced raw materials, rare botanicals, and real gold leaf highlights.</p>
+        </div>
+
+        <!-- Why 3: Luxury Packaging -->
+        <div class="why-card">
+          <div class="why-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 7.5l-9-5.25L3 7.5m18 0l-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+            </svg>
+          </div>
+          <h3 class="why-title">Luxury Packaging</h3>
+          <p class="why-desc">Heavy fluted glass flacons, hand-polished gold caps, and luxury embossed gift casing.</p>
+        </div>
+
+        <!-- Why 4: Worldwide Shipping -->
+        <div class="why-card">
+          <div class="why-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5" />
+            </svg>
+          </div>
+          <h3 class="why-title">Global Shipping</h3>
+          <p class="why-desc">Insured temperature-controlled worldwide shipping in luxury courier boxes.</p>
+        </div>
+
+        <!-- Why 5: Craftsmanship -->
+        <div class="why-card">
+          <div class="why-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17L17.25 21A2.653 2.653 0 0021 17.25l-5.877-5.877M11.42 15.17l-4.64-4.64-.525.525A2.556 2.556 0 005.5 12c0 .55.22 1.05.58 1.41l5.34 5.34c.36.36.86.58 1.41.58.55 0 1.05-.22 1.41-.58l.525-.525-4.639-4.64c.36.08.74.08 1.1-.01zM11.42 15.17c-.36-.09-.74-.09-1.1 0L6.75 11.6c.09-.36.09-.74 0-1.1L10.32 6.9c.36.09.74.09 1.1 0L14.95 10.4c-.09.36-.09.74 0 1.1l-3.53 3.67z" />
+            </svg>
+          </div>
+          <h3 class="why-title">Craftsmanship</h3>
+          <p class="why-desc">Each batch is micro-macerated for 6 months and numbered by our boutique perfumery.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       GIFT COLLECTION SECTION
+       ========================================================================== -->
+  <section class="gift-section" id="giftsets">
+    <div class="container">
+      <div class="gift-grid">
+        <div class="gift-visual">
+          <div class="gift-image-frame">
+            <img class="gift-img" src="assets/images/gift_collection.png" alt="Luxury gold embossed perfume gift packaging box set">
+          </div>
+        </div>
+        <div class="gift-content">
+          <span class="section-subtitle">Exquisite Gifting</span>
+          <h2 class="section-title" style="display:block; margin-bottom: 25px; text-align:left;">The Gift Collection</h2>
+          <p class="gift-description">
+            Celebrate life's most precious occasions with the gift of scent. Our curation sets are presented in luxury textured boxes tied with thick silk ribbons, complete with custom handwritten greeting scrolls.
+          </p>
+          
+          <ul class="gift-list">
+            <li class="gift-item">
+              <h3 class="gift-item-title">Wedding Gifts</h3>
+              <p class="gift-item-desc">Bridal boxes featuring matching gender flacons and gold-plated memory charms.</p>
+            </li>
+            <li class="gift-item">
+              <h3 class="gift-item-title">Special Occasions</h3>
+              <p class="gift-item-desc">Anniversary and milestone sets containing travel vials and solid scent balms.</p>
+            </li>
+            <li class="gift-item">
+              <h3 class="gift-item-title">Corporate Gifts</h3>
+              <p class="gift-item-desc">Bespoke leather coffrets stamped with initials, perfect for key brand partners.</p>
+            </li>
+          </ul>
+
+          <a href="#contact" class="btn btn-outline-gold">Inquire For Bespoke Sets</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       CUSTOMER REVIEWS SECTION
+       ========================================================================== -->
+  <section class="reviews-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Praise & Impressions</span>
+        <h2 class="section-title">Testimonials</h2>
+      </div>
+
+      <div class="reviews-grid">
+        <!-- Review 1 -->
+        <div class="review-card">
+          <div class="quote-icon">&ldquo;</div>
+          <p class="review-text">
+            SERAN Gold has completely redefined my fragrance collection. The sillage is incredibly luxurious, carrying a rare saffron note that gathers compliments everywhere I go. A masterpiece.
+          </p>
+          <div class="review-footer">
+            <span class="review-author">Helena V.</span>
+            <span class="review-verified">Verified Patron</span>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="review-card">
+          <div class="quote-icon">&ldquo;</div>
+          <p class="review-text">
+            The Oud de L'Empereur is the most prestigious agarwood scent I have ever encountered. Rich, deep, and perfectly balanced by rose. It feels expensive and sophisticated.
+          </p>
+          <div class="review-footer">
+            <span class="review-author">Marcus A.</span>
+            <span class="review-verified">Verified Patron</span>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="review-card">
+          <div class="quote-icon">&ldquo;</div>
+          <p class="review-text">
+            From the heavy fluted glass flacon to the slow-burning rose scent, SERAN Rose de Soie feels like silk sliding against bare skin. Unmatched craftsmanship.
+          </p>
+          <div class="review-footer">
+            <span class="review-author">Genevieve D.</span>
+            <span class="review-verified">Verified Patron</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       NEWSLETTER SECTION
+       ========================================================================== -->
+  <section class="newsletter-section">
+    <div class="container">
+      <div class="newsletter-box">
+        <h2 class="newsletter-title">Join The World Of SERAN</h2>
+        <p class="newsletter-desc">Be the first to discover exclusive master-blends, private collections, and limited editions.</p>
+        
+        <form class="newsletter-form" id="newsletter-form">
+          <input class="newsletter-input" type="email" placeholder="YOUR EMAIL ADDRESS" required aria-label="Email Address">
+          <button class="newsletter-btn" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       CONTACT SECTION
+       ========================================================================== -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Left Side: Info & Social Icons (STRICT REQUIREMENT: Socials ONLY exist here!) -->
+        <div class="contact-info-panel">
+          <div>
+            <h2 class="contact-info-title">The House</h2>
+            <div class="contact-info-items">
+              <div class="contact-info-item">
+                <span class="contact-info-label">Corporate Inquiries</span>
+                <span class="contact-info-value">ambassador@seranfragrances.com</span>
+              </div>
+              <div class="contact-info-item">
+                <span class="contact-info-label">Direct Concierge</span>
+                <span class="contact-info-value">+1 (800) 450-SERAN</span>
+              </div>
+              <div class="contact-info-item">
+                <span class="contact-info-label">The Atelier</span>
+                <span class="contact-info-value">720 Place Vendôme,<br>Paris 75001, France</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Social Icons (Strictly placed ONLY here) -->
+          <div class="social-icons-wrapper">
+            <span class="social-title">Follow The Journey</span>
+            <div class="social-icons">
+              <!-- Instagram -->
+              <a href="#" class="social-icon-btn" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+              </a>
+              <!-- Facebook -->
+              <a href="#" class="social-icon-btn" aria-label="Facebook">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                </svg>
+              </a>
+              <!-- TikTok -->
+              <a href="#" class="social-icon-btn" aria-label="TikTok">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
+                </svg>
+              </a>
+              <!-- YouTube -->
+              <a href="#" class="social-icon-btn" aria-label="YouTube">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+                  <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+                </svg>
+              </a>
+              <!-- Pinterest -->
+              <a href="#" class="social-icon-btn" aria-label="Pinterest">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <line x1="12" y1="8" x2="12" y2="16"></line>
+                  <line x1="8" y1="12" x2="16" y2="12"></line>
+                  <circle cx="12" cy="12" r="10"></circle>
+                </svg>
+              </a>
+              <!-- LinkedIn -->
+              <a href="#" class="social-icon-btn" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect x="2" y="9" width="4" height="12"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side: Contact Form -->
+        <div class="contact-form-panel">
+          <h2 class="contact-form-title">Send An Inquiry</h2>
+          <form id="contact-form">
+            <div class="form-grid">
+              <!-- Full Name -->
+              <div class="form-group">
+                <input type="text" class="form-input" id="form-name" required placeholder=" ">
+                <label for="form-name" class="form-label">Full Name</label>
+              </div>
+              <!-- Email Address -->
+              <div class="form-group">
+                <input type="email" class="form-input" id="form-email" required placeholder=" ">
+                <label for="form-email" class="form-label">Email Address</label>
+              </div>
+              <!-- Phone Number -->
+              <div class="form-group">
+                <input type="tel" class="form-input" id="form-phone" required placeholder=" ">
+                <label for="form-phone" class="form-label">Phone Number</label>
+              </div>
+              <!-- Subject -->
+              <div class="form-group">
+                <input type="text" class="form-input" id="form-subject" required placeholder=" ">
+                <label for="form-subject" class="form-label">Subject</label>
+              </div>
+              <!-- Message -->
+              <div class="form-group full-width">
+                <textarea class="form-input" id="form-message" required placeholder=" "></textarea>
+                <label for="form-message" class="form-label">Your Message</label>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Inquiry</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
+  <footer class="footer-section">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand Info -->
+        <div>
+          <h2 class="footer-logo">SERAN<span>.</span></h2>
+          <p class="footer-desc">
+            An ultra-premium fragrance house dedicated to the design of luxury scents, Slow-macerated and packaged in Grasse, France.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h3 class="footer-col-title">Quick Links</h3>
+          <ul class="footer-links">
+            <li class="footer-link-item"><a href="#home" class="footer-link">Home</a></li>
+            <li class="footer-link-item"><a href="#collections" class="footer-link">Collections</a></li>
+            <li class="footer-link-item"><a href="#bestsellers" class="footer-link">Best Sellers</a></li>
+            <li class="footer-link-item"><a href="#giftsets" class="footer-link">Gift Sets</a></li>
+            <li class="footer-link-item"><a href="#about" class="footer-link">About Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Collections Links -->
+        <div>
+          <h3 class="footer-col-title">Collections</h3>
+          <ul class="footer-links">
+            <li class="footer-link-item"><a href="#products" class="footer-link">Women's Collection</a></li>
+            <li class="footer-link-item"><a href="#products" class="footer-link">Men's Collection</a></li>
+            <li class="footer-link-item"><a href="#products" class="footer-link">Unisex Fragrances</a></li>
+            <li class="footer-link-item"><a href="#products" class="footer-link">Oud Selection</a></li>
+            <li class="footer-link-item"><a href="#products" class="footer-link">Limited Releases</a></li>
+          </ul>
+        </div>
+
+        <!-- Policies Links -->
+        <div>
+          <h3 class="footer-col-title">Policies</h3>
+          <ul class="footer-links">
+            <li class="footer-link-item"><a href="#" class="footer-link">Shipping Policy</a></li>
+            <li class="footer-link-item"><a href="#" class="footer-link">Refund Policy</a></li>
+            <li class="footer-link-item"><a href="#" class="footer-link">Privacy Policy</a></li>
+            <li class="footer-link-item"><a href="#" class="footer-link">Terms & Conditions</a></li>
+          </ul>
+        </div>
+      </div>
+
+      </div>
+    </div>
+  </footer>
+  </main>
+
+  <!-- ==========================================================================
+       DEDICATED COLLECTION PAGE VIEW
+       ========================================================================== -->
+  <section id="collection-page" class="collection-page" style="display: none;">
+    <div class="container">
+      <div class="collection-page-header">
+        <button class="back-to-home-btn" onclick="closeCollectionPage()">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18" />
+          </svg>
+          Back to House
+        </button>
+        <div class="collection-page-title-wrap">
+          <span class="collection-subtitle" id="col-page-subtitle">Exquisite Curation</span>
+          <h2 class="section-title" id="col-page-title">Women's Collection</h2>
+          <p class="collection-desc" id="col-page-desc"></p>
+        </div>
+      </div>
+      <div class="products-grid" id="collection-products-grid">
+        <!-- Injected dynamically by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       PRODUCT DETAIL MODAL
+       ========================================================================== -->
+  <div class="product-modal-overlay" id="product-modal">
+    <div class="product-modal-container">
+      <button class="product-modal-close" onclick="closeProductDetails()" aria-label="Close details modal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+      <div class="product-modal-content">
+        <div class="product-modal-media">
+          <img id="modal-product-img" src="" alt="">
+        </div>
+        <div class="product-modal-info">
+          <span class="product-category" id="modal-product-cat">Category</span>
+          <h2 class="product-modal-title" id="modal-product-title">Product Title</h2>
+          <span class="product-modal-price" id="modal-product-price">$00.00</span>
+          <p class="product-modal-desc" id="modal-product-desc">Description goes here.</p>
+          <div class="product-modal-notes-wrap">
+            <h4 class="notes-heading">Olfactory Notes</h4>
+            <p class="product-modal-notes" id="modal-product-notes">Notes detail.</p>
+          </div>
+          <div class="product-modal-actions">
+            <button class="btn btn-primary" id="modal-add-to-cart-btn">Add to Cart</button>
+            <button class="btn btn-secondary" id="modal-add-to-wishlist-btn">Add to Wishlist</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       CART & WISHLIST DRAWER OVERLAYS
+       ========================================================================== -->
+  <div class="drawer-overlay" id="drawer-overlay"></div>
+
+  <!-- Shopping Cart Drawer -->
+  <div class="drawer" id="cart-drawer">
+    <div class="drawer-header">
+      <h3 class="drawer-title">Shopping Cart</h3>
+      <button class="drawer-close-btn" aria-label="Close cart drawer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+    <div class="drawer-content" id="cart-items">
+      <!-- Injected by JS -->
+    </div>
+    <div class="drawer-footer">
+      <div class="drawer-summary-line total">
+        <span>Subtotal</span>
+        <span id="cart-total-val">$0.00</span>
+      </div>
+      <div class="drawer-footer-actions">
+        <button class="btn btn-primary" onclick="showToast('Proceeding to luxury checkout...')">Checkout</button>
+        <button class="btn btn-secondary drawer-close-btn">Continue Shopping</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Wishlist Drawer -->
+  <div class="drawer" id="wishlist-drawer">
+    <div class="drawer-header">
+      <h3 class="drawer-title">Wishlist</h3>
+      <button class="drawer-close-btn" aria-label="Close wishlist drawer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+    <div class="drawer-content" id="wishlist-items">
+      <!-- Injected by JS -->
+    </div>
+    <div class="drawer-footer">
+      <button class="btn btn-secondary drawer-close-btn" style="width: 100%;">Close Wishlist</button>
+    </div>
+  </div>
+
+  <!-- GSAP Core & ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <!-- JavaScript Entry Point -->
+  <script src="app.js"></script>
+</body>
+</html>
